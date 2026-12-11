@@ -9,3 +9,12 @@
 .savings-projection-row.savings-behind .budget-label{color:#ff9baa}
 .savings-behind-bar{background:#4a1b29;border:1px solid #873246}
 .savings-behind-bar i{background:linear-gradient(90deg,#ff526f,#ff8798)}
+
+/* V3.3.1 — concise savings status and month-by-month shortfall summary */
+.savings-shortfall-heading{font-size:13px;font-weight:800;margin:14px 0 6px;color:#ff9baa}
+.savings-shortfall-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 10px;margin:6px 0;border:1px solid #873246;border-radius:10px;background:#35121b;color:#ff8798;font-size:13px}
+.savings-shortfall-row small{display:block;color:#ff9baa;font-size:11px;margin-top:3px}
+.savings-shortfall-row> b{white-space:nowrap;text-align:right}
+.savings-recovery{display:grid;gap:4px;margin-top:12px;padding:10px;border:1px solid #6b5220;border-radius:10px;background:#30250d}
+.savings-recovery>b{font-size:12px;color:#ffd166}
+.savings-recovery>span{font-size:18px;font-weight:800;color:#ffe29a}
